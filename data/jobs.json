@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:56:33.631Z",
-  "jobCount": 82,
+  "generatedAt": "2026-12-03T06:03:40.923Z",
+  "jobCount": 90,
   "companyCount": 42,
   "errors": [
     {
@@ -17,6 +17,124 @@
     }
   ],
   "jobs": [
+    {
+      "id": "maitri-project-manager",
+      "companyId": "maitri",
+      "company": "Maitri Services",
+      "title": "Project Manager",
+      "department": "Delivery / PM",
+      "domain": "Delivery / PM",
+      "seniority": "Manager",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": "2026-12-03",
+      "deadline": null,
+      "applyUrl": "https://np.linkedin.com/jobs/view/project-manager-at-maitri-services-4497108429",
+      "careersUrl": "https://www.linkedin.com/company/maitri-services/jobs/",
+      "applyEmail": "contact@maitriservices.com",
+      "applyHow": "Apply on LinkedIn: https://np.linkedin.com/jobs/view/project-manager-at-maitri-services-4497108429",
+      "summary": "Project Manager at Maitri Services (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "descriptionHtml": "Project Manager at Maitri Services (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "requirementsHtml": "",
+      "source": "LinkedIn",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "cloudfactory-C4D3CA4390",
+      "companyId": "cloudfactory",
+      "company": "CloudFactory",
+      "title": "Senior Software Engineer",
+      "department": "Technology",
+      "domain": "Technology",
+      "seniority": "Senior",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Kathmandu, Nepal",
+      "postedAt": "2026-12-02",
+      "deadline": null,
+      "applyUrl": "https://apply.workable.com/j/C4D3CA4390",
+      "careersUrl": "https://www.cloudfactory.com/careers",
+      "applyEmail": null,
+      "applyHow": "Apply via Workable on the CloudFactory careers board. Use the Apply button on the job page.",
+      "summary": "",
+      "descriptionHtml": "",
+      "requirementsHtml": "",
+      "source": "Workable",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "cedargate-R1574603",
+      "companyId": "cedargate",
+      "company": "Cedar Gate Technologies",
+      "title": "Senior Data QA Engineer",
+      "department": "IT Design and Development; QA and Testing",
+      "domain": "QA / Testing",
+      "seniority": "Senior",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [
+        "QA"
+      ],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Kathmandu, Nepal",
+      "postedAt": "2026-12-02",
+      "deadline": null,
+      "applyUrl": "https://jobs.iqvia.com/en/job/R1574603/senior-data-qa-engineer",
+      "careersUrl": "https://jobs.iqvia.com/en/jobs?businesses=CEDAR+GATE+TECHNOLOGIES&locations=Nepal",
+      "applyEmail": "careers@cedargate.com",
+      "applyHow": "Apply on the IQVIA careers portal: https://jobs.iqvia.com/en/job/R1574603/senior-data-qa-engineer",
+      "summary": "",
+      "descriptionHtml": "",
+      "requirementsHtml": "",
+      "source": "IQVIA Career Portal",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "cloudfactory-D6F60C1A66",
+      "companyId": "cloudfactory",
+      "company": "CloudFactory",
+      "title": "Construction Analyst",
+      "department": "Operations",
+      "domain": "Operations",
+      "seniority": "Mid",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [],
+      "employmentType": "Contract",
+      "workType": "On-site",
+      "location": "Kathmandu, Nepal",
+      "postedAt": "2026-12-01",
+      "deadline": null,
+      "applyUrl": "https://apply.workable.com/j/D6F60C1A66",
+      "careersUrl": "https://www.cloudfactory.com/careers",
+      "applyEmail": null,
+      "applyHow": "Apply via Workable on the CloudFactory careers board. Use the Apply button on the job page.",
+      "summary": "",
+      "descriptionHtml": "",
+      "requirementsHtml": "",
+      "source": "Workable",
+      "listingKind": "vacancy"
+    },
     {
       "id": "cedargate-R1576264",
       "companyId": "cedargate",
@@ -146,35 +264,6 @@
       "descriptionHtml": "<p style=\"line-height:1.38;margin-top:16px;margin-bottom:16px;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#2b333a;\"><span style=\"font-weight:700;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">About Fusemachines</span></span></span></span></span></span></p><p style=\"line-height:1.38;margin-top:16px;margin-bottom:16px;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#2b333a;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Fusemachines is a 10+ year old AI company, dedicated to delivering state-of-the-art AI products and solutions to a diverse range of industries. Founded by Sameer Maskey, Ph.D., an Adjunct Associate Professor at Columbia University, our company is on a steadfast mission to democratize AI and harness the power of global AI talent from underserved communities. With a robust presence in four countries and a dedicated team of over 400 full-time employees, we are committed to fostering AI transformation journeys for businesses worldwide. At Fusemachines, we not only bridge the gap between AI advancement and its global impact but also strive to deliver the most advanced technology solutions to the world.&#160;</span></span></span></span></span></span></p><p style=\"line-height:1.38;margin-top:16px;margin-bottom:16px;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#2b333a;\"><span style=\"font-weight:700;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">About the role</span></span></span></span></span></span></p><p style=\"line-height:1.38;text-align:justify;margin-top:16px;margin-bottom:16px;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">This is a full-time position.</span></span></span></span></span></span></p><p style=\"line-height:1.38;text-align:justify;margin-top:16px;margin-bottom:16px;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:700;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Qualification / Skill Set Requirement:</span></span></span></span></span></span></p><ul><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">5+ years of hands-on experience in data analysis and reporting, with strong expertise in Power BI.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Proficient in DAX, Power Query (M), and SQL for data modeling, transformation, and reporting.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Strong understanding of data modeling, relational databases, and data warehousing concepts.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Experience integrating data from multiple sources: databases, APIs, flat files, cloud platforms (Azure, AWS, or GCP).</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Skilled in dashboard and report development, creating interactive and insightful visualizations for business stakeholders.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Knowledge of data quality, governance, and best practices to ensure accurate and reliable reporting.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Strong analytical, problem-solving, and critical-thinking skills to identify trends, patterns, and actionable insights.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Familiarity with BI best practices, performance optimization of dashboards, and end-user adoption strategies.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Excellent communication and documentation skills, able to translate complex data into clear insights for business teams.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Certifications preferred: Microsoft Certified: Data Analyst Associate (Power BI), or other relevant BI certifications.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Understanding of AI and Machine Learning principles, with experience leveraging AI tools and features within Power BI for predictive analytics and automated insights.</span></span></span></span></span></span></li></ul><p style=\"line-height:1.38;text-align:justify;margin-top:16px;margin-bottom:16px;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:700;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Responsibilities:</span></span></span></span></span></span></p><ul><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Develop, maintain, and optimize Power BI dashboards and reports for business insights.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Design and implement data models, measures, and calculations using DAX and Power Query.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Integrate data from multiple sources: SQL/NoSQL databases, APIs, Excel, cloud platforms.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Collaborate with business stakeholders to gather requirements and translate them into actionable insights.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Monitor and improve report performance, usability, and scalability.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Ensure data accuracy, consistency, and governance across dashboards and reports.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Provide ad-hoc analysis and insights to support decision-making.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Document reporting processes, data sources, and business logic.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Train and mentor team members and business users on Power BI best practices.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Actively participate in Agile ceremonies and continuous improvement initiatives.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Participate in Agile processes and contribute to continuous improvement initiatives.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Incorporate AI and Machine Learning models into Power BI workflows to enhance data analytics capabilities.</span></span></span></span></span></span></li><li style=\"list-style-type:disc;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:normal;\"><span style=\"text-decoration:none;\">Leverage approved AI coding workflows to improve delivery speed while upholding code review, security, and testing standards.</span></span></span></span></span></span></li></ul><p style=\"line-height:1.38;text-align:justify;margin-top:16px;margin-bottom:16px;\"><span style=\"font-size:11pt;font-variant:normal;white-space:pre-wrap;\"><span style=\"font-family:Arial, sans-serif;\"><span style=\"color:#000000;\"><span style=\"font-weight:400;\"><span style=\"font-style:italic;\"><span style=\"text-decoration:none;\">Equal Opportunity Employer: Race, Color, Religion, Sex, Sexual Orientation, Gender Identity, National Origin, Age, Genetic Information, Disability, Protected Veteran Status, or any other legally protected group status.</span></span></span></span></span></span></p>",
       "requirementsHtml": "",
       "source": "Fusemachines careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "niural-payroll-tech-operations-specialist",
-      "companyId": "niural",
-      "company": "Niural",
-      "title": "Payroll Tech Operations Specialist",
-      "department": "Engineering",
-      "domain": "Engineering",
-      "seniority": "Mid",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": "2026-11-30",
-      "deadline": null,
-      "applyUrl": "https://np.linkedin.com/jobs/view/payroll-tech-operations-specialist-at-niural-ai-4496099798",
-      "careersUrl": "https://www.niural.com/careers",
-      "applyEmail": "team@niural.com",
-      "applyHow": "Apply on LinkedIn: https://np.linkedin.com/jobs/view/payroll-tech-operations-specialist-at-niural-ai-4496099798",
-      "summary": "Payroll Tech Operations Specialist at Niural (Lalitpur, Nepal). View and apply directly on LinkedIn.",
-      "descriptionHtml": "Payroll Tech Operations Specialist at Niural (Lalitpur, Nepal). View and apply directly on LinkedIn.",
-      "requirementsHtml": "",
-      "source": "LinkedIn",
       "listingKind": "vacancy"
     },
     {
@@ -354,6 +443,35 @@
       "listingKind": "vacancy"
     },
     {
+      "id": "maitri-salesforce-engineer-field-service",
+      "companyId": "maitri",
+      "company": "Maitri Services",
+      "title": "Salesforce Engineer (Field Service)",
+      "department": "Sales / BD",
+      "domain": "Sales / BD",
+      "seniority": "Mid",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": "2026-11-23",
+      "deadline": null,
+      "applyUrl": "https://np.linkedin.com/jobs/view/salesforce-engineer-field-service-at-maitri-services-4493588553",
+      "careersUrl": "https://www.linkedin.com/company/maitri-services/jobs/",
+      "applyEmail": "contact@maitriservices.com",
+      "applyHow": "Apply on LinkedIn: https://np.linkedin.com/jobs/view/salesforce-engineer-field-service-at-maitri-services-4493588553",
+      "summary": "Salesforce Engineer (Field Service) at Maitri Services (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "descriptionHtml": "Salesforce Engineer (Field Service) at Maitri Services (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "requirementsHtml": "",
+      "source": "LinkedIn",
+      "listingKind": "vacancy"
+    },
+    {
       "id": "niural-content-marketing-coordinator",
       "companyId": "niural",
       "company": "Niural",
@@ -440,35 +558,6 @@
       "descriptionHtml": "We are seeking a skilled QA Automation Engineer experienced in the software development lifecycle, capable of performing automated testing along with manual testing, analyzing issues, designing and implementing test solutions, developing test strategies, and collaborating with cross-functional teams to ensure high-quality, reliable software delivery.",
       "requirementsHtml": "",
       "source": "Verisk Career Portal (Oracle Cloud)",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "niural-graphic-designer",
-      "companyId": "niural",
-      "company": "Niural",
-      "title": "Graphic Designer",
-      "department": "Design",
-      "domain": "Design",
-      "seniority": "Mid",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": "2026-11-10",
-      "deadline": null,
-      "applyUrl": "https://np.linkedin.com/jobs/view/graphic-designer-at-niural-ai-4489449114",
-      "careersUrl": "https://www.niural.com/careers",
-      "applyEmail": "team@niural.com",
-      "applyHow": "Apply on LinkedIn: https://np.linkedin.com/jobs/view/graphic-designer-at-niural-ai-4489449114",
-      "summary": "Graphic Designer at Niural (Lalitpur, Nepal). View and apply directly on LinkedIn.",
-      "descriptionHtml": "Graphic Designer at Niural (Lalitpur, Nepal). View and apply directly on LinkedIn.",
-      "requirementsHtml": "",
-      "source": "LinkedIn",
       "listingKind": "vacancy"
     },
     {
@@ -617,6 +706,95 @@
       "listingKind": "vacancy"
     },
     {
+      "id": "niural-software-engineer-ii-backend",
+      "companyId": "niural",
+      "company": "Niural",
+      "title": "Software Engineer II - Backend",
+      "department": "Backend",
+      "domain": "Backend",
+      "seniority": "Mid",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": "2026-11-10",
+      "deadline": null,
+      "applyUrl": "https://np.linkedin.com/jobs/view/software-engineer-ii-backend-at-niural-ai-4489437486",
+      "careersUrl": "https://www.niural.com/careers",
+      "applyEmail": "team@niural.com",
+      "applyHow": "Apply on LinkedIn: https://np.linkedin.com/jobs/view/software-engineer-ii-backend-at-niural-ai-4489437486",
+      "summary": "Software Engineer II - Backend at Niural (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "descriptionHtml": "Software Engineer II - Backend at Niural (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "requirementsHtml": "",
+      "source": "LinkedIn",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "niural-senior-software-engineer-i-backend",
+      "companyId": "niural",
+      "company": "Niural",
+      "title": "Senior Software Engineer I - Backend",
+      "department": "Backend",
+      "domain": "Backend",
+      "seniority": "Senior",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": "2026-11-10",
+      "deadline": null,
+      "applyUrl": "https://np.linkedin.com/jobs/view/senior-software-engineer-i-backend-at-niural-ai-4489449113",
+      "careersUrl": "https://www.niural.com/careers",
+      "applyEmail": "team@niural.com",
+      "applyHow": "Apply on LinkedIn: https://np.linkedin.com/jobs/view/senior-software-engineer-i-backend-at-niural-ai-4489449113",
+      "summary": "Senior Software Engineer I - Backend at Niural (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "descriptionHtml": "Senior Software Engineer I - Backend at Niural (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "requirementsHtml": "",
+      "source": "LinkedIn",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "maitri-senior-software-engineer-python",
+      "companyId": "maitri",
+      "company": "Maitri Services",
+      "title": "Senior Software Engineer (Python)",
+      "department": "Engineering",
+      "domain": "Engineering",
+      "seniority": "Senior",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [
+        "Python"
+      ],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": "2026-11-06",
+      "deadline": null,
+      "applyUrl": "https://np.linkedin.com/jobs/view/senior-software-engineer-python-at-maitri-services-4486995043",
+      "careersUrl": "https://www.linkedin.com/company/maitri-services/jobs/",
+      "applyEmail": "contact@maitriservices.com",
+      "applyHow": "Apply on LinkedIn: https://np.linkedin.com/jobs/view/senior-software-engineer-python-at-maitri-services-4486995043",
+      "summary": "Senior Software Engineer (Python) at Maitri Services (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "descriptionHtml": "Senior Software Engineer (Python) at Maitri Services (Lalitpur, Nepal). View and apply directly on LinkedIn.",
+      "requirementsHtml": "",
+      "source": "LinkedIn",
+      "listingKind": "vacancy"
+    },
+    {
       "id": "leapfrog-senior-devops-engineer-leapfrog",
       "companyId": "leapfrog",
       "company": "Leapfrog Technology",
@@ -684,10 +862,10 @@
       "listingKind": "vacancy"
     },
     {
-      "id": "hybridnews-finance-assistant-3",
+      "id": "hybridnews-finance-assistant-ktm-1",
       "companyId": "hybridnews",
       "company": "Hybrid News Limited",
-      "title": "Finance Assistant",
+      "title": "Finance Assistant - KTM",
       "department": "Finance",
       "domain": "Finance",
       "seniority": "Mid",
@@ -702,7 +880,7 @@
       "location": "Kathmandu, Nepal",
       "postedAt": "2026-10-14 13:20:26 UTC",
       "deadline": null,
-      "applyUrl": "https://hybrid.recruitee.com/o/finance-assistant-3/c/new",
+      "applyUrl": "https://hybrid.recruitee.com/o/finance-assistant-ktm-1/c/new",
       "careersUrl": "https://hybrid.recruitee.com",
       "applyEmail": null,
       "applyHow": "Apply on the Hybrid News Limited careers portal. The posting opens their Recruitee form — attach your CV and answer the screening questions.",
@@ -833,35 +1011,6 @@
       "listingKind": "vacancy"
     },
     {
-      "id": "cloudfactory-520F8ECF19",
-      "companyId": "cloudfactory",
-      "company": "CloudFactory",
-      "title": "Senior Software Engineer",
-      "department": "Technology",
-      "domain": "Technology",
-      "seniority": "Senior",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Kathmandu, Nepal",
-      "postedAt": "2026-08-11",
-      "deadline": null,
-      "applyUrl": "https://apply.workable.com/j/520F8ECF19",
-      "careersUrl": "https://www.cloudfactory.com/careers",
-      "applyEmail": null,
-      "applyHow": "Apply via Workable on the CloudFactory careers board. Use the Apply button on the job page.",
-      "summary": "",
-      "descriptionHtml": "",
-      "requirementsHtml": "",
-      "source": "Workable",
-      "listingKind": "vacancy"
-    },
-    {
       "id": "leapfrog-solution-architect-2",
       "companyId": "leapfrog",
       "company": "Leapfrog Technology",
@@ -986,7 +1135,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Marketing Assistant - Nepalgunj - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar)",
-      "descriptionHtml": "Marketing Assistant - Nepalgunj - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Marketing Assistant - Nepalgunj Nepalgunj, Nepal Application Deadline: Dec 15, 2026 Last Updated: 15 hours ago Full Time Entry Level Business Development Apply Now The Marketing Assistant will support the execution of eSewa&#39;s marketing initiatives to strengthen brand visibility, enhance customer engagement, and support business growth in the assigned region. This role focuses on assisting with promotional campaigns, coordinating branding activities, supporting field marketing operations, and maintaining effective communication with internal teams and external partners. The ideal candidate should be proactive, organized, creative, and capable of working in a dynamic, field-oriented environment. Qualification and ",
+      "descriptionHtml": "Marketing Assistant - Nepalgunj - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Marketing Assistant - Nepalgunj Nepalgunj, Nepal Application Deadline: Dec 15, 2026 Last Updated: 18 hours ago Full Time Entry Level Business Development Apply Now We are looking for a dynamic, target-oriented, and self-motivated individual to join our team as a Business Outreach Officer . The ideal candidate will be responsible for driving business growth, expanding market presence, developing strategic partnerships, and strengthening eSewa&#39;s business network within the assigned region. The role requires strong business development and relationship management skills, along with the ability to identify new business opportunities, achieve sales targets, and execute effective m",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1019,7 +1168,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Assistant Manager – Business Development (Insurance & Health) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Part",
-      "descriptionHtml": "Assistant Manager – Business Development (Insurance & Health) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Assistant Manager – Business Development (Insurance & Health) Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 15 hours ago Full Time Managerial Level Business Development Apply Now Assistant Manager &ndash; Business Development will be responsible for driving and supporting the growth of eSewa&rsquo;s Health & Insurance business through strategic business development, product innovation, partnership management, market expansion, and effective execution of key business initiatives. The role will provide managerial oversight and cross-functional leadership in the development, implementation, and performance management of insurance products and services, while ensuring ",
+      "descriptionHtml": "Assistant Manager – Business Development (Insurance & Health) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Assistant Manager – Business Development (Insurance & Health) Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 1 day ago Full Time Managerial Level Business Development Apply Now Assistant Manager &ndash; Business Development will be responsible for driving and supporting the growth of eSewa&rsquo;s Health & Insurance business through strategic business development, product innovation, partnership management, market expansion, and effective execution of key business initiatives. The role will provide managerial oversight and cross-functional leadership in the development, implementation, and performance management of insurance prod",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1033,9 +1182,9 @@
       "domain": "Engineering",
       "seniority": "Mid",
       "experience": {
-        "min": 1,
-        "max": 2,
-        "label": "1–2 years"
+        "min": null,
+        "max": null,
+        "label": "Not specified"
       },
       "techStack": [
         "Python",
@@ -1052,7 +1201,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Hospitality Partnership Executive (Biratnagar) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executi",
-      "descriptionHtml": "Hospitality Partnership Executive (Biratnagar) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Hospitality Partnership Executive (Biratnagar) Biratnagar, Nepal Application Deadline: Dec 15, 2026 Last Updated: 15 hours ago Full Time Entry Level Business Development Apply Now Hospitality Partnership Executive will be responsible for onboarding hotel partners, managing partner relationships, ensuring inventory and content accuracy, and driving booking performance through effective coordination, quality control, and data-driven execution. The role plays a key part in strengthening hospitality partnerships and optimizing hotel visibility and sales on the platform. Qualification and Experience Bachelor&rsquo;s degree in Hospitality Management, Marketing, or a related field 1-2 years of experience in ",
+      "descriptionHtml": "Hospitality Partnership Executive (Biratnagar) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Hospitality Partnership Executive (Biratnagar) Biratnagar, Nepal Application Deadline: Dec 15, 2026 Last Updated: 1 day ago Full Time Entry Level Business Development Apply Now Hospitality Partnership Executive will be responsible for onboarding hotel partners, managing partner relationships, ensuring inventory and content accuracy, and driving booking performance through effective coordination, quality control, and data-driven execution. The role plays a key part in strengthening hospitality partnerships and optimizing hotel visibility and sales on the platform. Qualification and Experience Bachelor&rsquo;s degree in Hospitality Management, Marketing, or a related",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1066,9 +1215,9 @@
       "domain": "Engineering",
       "seniority": "Mid",
       "experience": {
-        "min": 1,
-        "max": 2,
-        "label": "1–2 years"
+        "min": null,
+        "max": null,
+        "label": "Not specified"
       },
       "techStack": [
         "Python",
@@ -1085,7 +1234,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Hospitality Partnership Executive (Nepalgunj) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executiv",
-      "descriptionHtml": "Hospitality Partnership Executive (Nepalgunj) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Hospitality Partnership Executive (Nepalgunj) Nepalgunj, Nepal Application Deadline: Dec 15, 2026 Last Updated: 15 hours ago Full Time Entry Level Business Development Apply Now Hospitality Partnership Executive will be responsible for onboarding hotel partners, managing partner relationships, ensuring inventory and content accuracy, and driving booking performance through effective coordination, quality control, and data-driven execution. The role plays a key part in strengthening hospitality partnerships and optimizing hotel visibility and sales on the platform. Qualification and Experience Bachelor&rsquo;s degree in Hospitality Management, Marketing, or a related field 1-2 years of experience in hos",
+      "descriptionHtml": "Hospitality Partnership Executive (Nepalgunj) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Hospitality Partnership Executive (Nepalgunj) Nepalgunj, Nepal Application Deadline: Dec 15, 2026 Last Updated: 1 day ago Full Time Entry Level Business Development Apply Now Hospitality Partnership Executive will be responsible for onboarding hotel partners, managing partner relationships, ensuring inventory and content accuracy, and driving booking performance through effective coordination, quality control, and data-driven execution. The role plays a key part in strengthening hospitality partnerships and optimizing hotel visibility and sales on the platform. Qualification and Experience Bachelor&rsquo;s degree in Hospitality Management, Marketing, or a related fi",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1099,9 +1248,9 @@
       "domain": "Engineering",
       "seniority": "Mid",
       "experience": {
-        "min": 1,
-        "max": 2,
-        "label": "1–2 years"
+        "min": null,
+        "max": null,
+        "label": "Not specified"
       },
       "techStack": [
         "Python",
@@ -1118,7 +1267,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Hospitality Partnership Executive (Butwal) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (",
-      "descriptionHtml": "Hospitality Partnership Executive (Butwal) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Sales Available Sales Jobs Sales Officer F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Hospitality Partnership Executive (Butwal) Butwal, Nepal Application Deadline: Dec 15, 2026 Last Updated: 15 hours ago Full Time Entry Level Business Development Apply Now Hospitality Partnership Executive will be responsible for onboarding hotel partners, managing partner relationships, ensuring inventory and content accuracy, and driving booking performance through effective coordination, quality control, and data-driven execution. The role plays a key part in strengthening hospitality partnerships and optimizing hotel visibility and sales on the platform. Qualification and Experience Bachelor&rsquo;s degree in Hospitality Management, Marketing, or a related field 1-2 years of experience in hospitality,",
+      "descriptionHtml": "Hospitality Partnership Executive (Butwal) - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Sales Available Sales Jobs Sales Officer F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Hospitality Partnership Executive (Butwal) Butwal, Nepal Application Deadline: Dec 15, 2026 Last Updated: 1 day ago Full Time Entry Level Business Development Apply Now Hospitality Partnership Executive will be responsible for onboarding hotel partners, managing partner relationships, ensuring inventory and content accuracy, and driving booking performance through effective coordination, quality control, and data-driven execution. The role plays a key part in strengthening hospitality partnerships and optimizing hotel visibility and sales on the platform. Qualification and Experience Bachelor&rsquo;s degree in Hospitality Management, Marketing, or a related field 1-2 y",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1151,7 +1300,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Business Development Assistant - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) ",
-      "descriptionHtml": "Business Development Assistant - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Vidhypro Crafts Business Development Assistant Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Associate Level Business Development Apply Now The role of Business Development Assistant is responsible for driving business growth by identifying and developing strategic partnerships, expanding channel networks, and generating new business opportunities. It involves managing partner and client relationships, conducting product demonstrations, negotiating agreements, and driving lead conversion to achieve assigned business targets. Qualification and Experience Bachelors Degree (completed) in Business Administration or related management domain. 2-3 years of prior work expe",
+      "descriptionHtml": "Business Development Assistant - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Vidhypro Crafts Business Development Assistant Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Associate Level Business Development Apply Now The role of Business Development Assistant is responsible for driving business growth by identifying and developing strategic partnerships, expanding channel networks, and generating new business opportunities. It involves managing partner and client relationships, conducting product demonstrations, negotiating agreements, and driving lead conversion to achieve assigned business targets. Qualification and Experience Bachelors Degree (completed) in Business Administration or related managemen",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1184,7 +1333,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Business Development Assistant - Hospitality - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive",
-      "descriptionHtml": "Business Development Assistant - Hospitality - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Sales Available Sales Jobs Sales Officer F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Business Development Assistant - Hospitality Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 15 hours ago Full Time Entry Level Business Development Apply Now eSewa is seeking a proactive, result-oriented, and relationship-focused individual for the position of Business Development Assistant &ndash; Hospitality . The ideal candidate will be responsible for identifying business opportunities within the hospitality sector, expanding the company&#39;s hotel and hospitality client base, managing client relationships, and coordinating with internal teams to ensure smooth business operations. The role involves lead generation, client engagement, contract management, reporting, and issue re",
+      "descriptionHtml": "Business Development Assistant - Hospitality - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Business Development Assistant - Hospitality Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 1 day ago Full Time Entry Level Business Development Apply Now eSewa is seeking a proactive, result-oriented, and relationship-focused individual for the position of Business Development Assistant &ndash; Hospitality . The ideal candidate will be responsible for identifying business opportunities within the hospitality sector, expanding the company&#39;s hotel and hospitality client base, managing client relationships, and coordinating with internal teams to ensure smooth business operations. The role involves lead generation, client engagement, contract m",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1217,7 +1366,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Business Development Executive - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) ",
-      "descriptionHtml": "Business Development Executive - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Business Development Executive F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Entry Level Business Development Apply Now The role of Business Development Executive is to focuse on enhancing user experience and driving business operations across our mobile banking platforms by working closely with banking partners and internal stakeholders. It involves developing and implementing strategies to improve user acquisition, registration, activation, engagement, and retention while driving revenue growth through mobile banking services, top-up, and SMS businesses. Qualification and Experience Bachelor&rsquo;s Degree (Masters preferred) in ",
+      "descriptionHtml": "Business Development Executive - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Business Development Executive F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Entry Level Business Development Apply Now The role of Business Development Executive is to focuse on enhancing user experience and driving business operations across our mobile banking platforms by working closely with banking partners and internal stakeholders. It involves developing and implementing strategies to improve user acquisition, registration, activation, engagement, and retention while driving revenue growth through mobile banking services, top-up, and SMS businesses. Qualification and Experience Bachelor&",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1250,7 +1399,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "SALES OFFICER - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality",
-      "descriptionHtml": "SALES OFFICER - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Sales Available Sales Jobs Sales Officer F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Travels and Tours SALES OFFICER Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 15 hours ago Full Time Mid Level Business Development Apply Now eSewa Travels and Tours Pvt. Ltd. is seeking a dynamic, proactive, and target-driven professional for the position of Business Development Officer &ndash; Sales (International Ticketing). The ideal candidate will be responsible for driving business growth by expanding the company&#39;s B2B travel agency network, strengthening relationships with existing agents, and increasing international airline ticket sales through the company&#39;s online ticketing platform. This role requires a strong understanding of sales and business development, the ability to identify and convert",
+      "descriptionHtml": "SALES OFFICER - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Travels and Tours SALES OFFICER Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 1 day ago Full Time Mid Level Business Development Apply Now eSewa Travels and Tours Pvt. Ltd. is seeking a dynamic, proactive, and target-driven professional for the position of Business Development Officer &ndash; Sales (International Ticketing). The ideal candidate will be responsible for driving business growth by expanding the company&#39;s B2B travel agency network, strengthening relationships with existing agents, and increasing international airline ticket sales through the company&#39;s online ticketing platform. This role requires a strong understanding of sales and business development, t",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1283,7 +1432,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Research and Strategic Planning Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Bir",
-      "descriptionHtml": "Research and Strategic Planning Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Esewa Money Transfer Research and Strategic Planning Officer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Mid Level Business Growth Apply Now This role is responsible for research, market intelligence, and strategic business analysis within the remittance and fintech sector. It involves analyzing market trends, customer behavior, competitors, regulations, and financial data to identify new business opportunities, products, partnerships, and growth areas. The role also supports management with data-driven insights and strategic recommendations while coordinating cross-functional initiatives across Business, Operations, Technology, Compliance, ",
+      "descriptionHtml": "Research and Strategic Planning Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Esewa Money Transfer Research and Strategic Planning Officer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Mid Level Business Growth Apply Now This role is responsible for research, market intelligence, and strategic business analysis within the remittance and fintech sector. It involves analyzing market trends, customer behavior, competitors, regulations, and financial data to identify new business opportunities, products, partnerships, and growth areas. The role also supports management with data-driven insights and strategic recommendations while coordinating cross-functional initiatives across Business",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1316,7 +1465,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Executive Assistant to CEO - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSew",
-      "descriptionHtml": "Executive Assistant to CEO - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Sales Available Sales Jobs Sales Officer F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Executive Assistant to CEO Pulchowk Application Deadline: Dec 11, 2026 Last Updated: 4 days ago Full Time Mid Level Business Growth Apply Now The Executive Assistant to the CEO will provide high-level executive and administrative support to the CEO, ensuring effective management of the CEO&rsquo;s schedule, meetings, communications, Board coordination, senior management activities, strategic assignments, and follow-ups. Qualification and Experience Master&rsquo;s degree in Management, Business Administration, Communications, or a related field. 3&ndash;4 years of relevant experience in Executive Assistance, Management Support, Corporate Affairs, Administration, or a similar role. Job Description 1. Executive & Calendar M",
+      "descriptionHtml": "Executive Assistant to CEO - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Executive Assistant to CEO Pulchowk Application Deadline: Dec 11, 2026 Last Updated: 5 days ago Full Time Mid Level Business Growth Apply Now The Executive Assistant to the CEO will provide high-level executive and administrative support to the CEO, ensuring effective management of the CEO&rsquo;s schedule, meetings, communications, Board coordination, senior management activities, strategic assignments, and follow-ups. Qualification and Experience Master&rsquo;s degree in Management, Business Administration, Communications, or a related field. 3&ndash;4 years of relevant experience in Executive Assistance, Management Support, Corporate Affairs, Administration, or a similar role. Job ",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1350,7 +1499,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Backend Engineer - Python/Django - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar",
-      "descriptionHtml": "Backend Engineer - Python/Django - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Backend Engineer - Python/Django F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Associate Level Software Engineer Apply Now We are looking for a skilled Python/Django Backend Engineer to design, develop, and maintain scalable, secure, and high-performance backend systems. The ideal candidate should have hands-on experience with Django 5, Django REST Framework (DRF), real-time communication, asynchronous task processing, third-party integrations, and Docker-based deployment workflows. The candidate will work on backend APIs, real-time order management, payment systems, reporting utilities, and production-ready application infrastru",
+      "descriptionHtml": "Backend Engineer - Python/Django - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Sales Available Sales Jobs Sales Officer F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Backend Engineer - Python/Django F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Associate Level Software Engineer Apply Now We are looking for a skilled Python/Django Backend Engineer to design, develop, and maintain scalable, secure, and high-performance backend systems. The ideal candidate should have hands-on experience with Django 5, Django REST Framework (DRF), real-time communication, asynchronous task processing, third-party integrations, and Docker-based deployment workflows. The candidate will work on backend APIs, real-time order management, payment systems, reporting utilities, and ",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1384,40 +1533,7 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Frontend Engineer - AngularJS - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) e",
-      "descriptionHtml": "Frontend Engineer - AngularJS - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Frontend Engineer - AngularJS F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Associate Level Software Engineer Apply Now We are looking for a skilled Frontend Engineer with experience in AngularJS, JavaScript, HTML5, and CSS3 to develop and maintain responsive, interactive, and user-friendly web applications. The candidate will work closely with backend developers working with Python, Django, and Django REST Framework (DRF) to integrate APIs and deliver seamless application functionality. The role focuses on building frontend interfaces for our food-ordering and restaurant management platform, including customer ordering, merchant da",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-finance-officer-f1soft",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Finance Officer",
-      "department": "Finance",
-      "domain": "Finance",
-      "seniority": "Mid",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [
-        "Python",
-        "Django",
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Dec 30, 2026",
-      "applyUrl": "https://career.f1soft.com/jobs/finance-officer-f1soft",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Finance Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitali",
-      "descriptionHtml": "Finance Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Finance Officer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Mid Level Account and Finance Apply Now The role of Finance Officer is responsible for managing day-to-day accounting and financial operations, ensuring accurate transaction processing, timely payments, and regular financial reconciliations. It involves supporting periodic financial closing, preparation of financial statements and MIS reports, and coordinating audit-related activities. Qualification and Experience Master&#39;s Degree in Management domain (completed or persuing) or Chartered Accountant. Around 4-5 years of prior work experience in Finance related roles. Job Description ",
+      "descriptionHtml": "Frontend Engineer - AngularJS - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Frontend Engineer - AngularJS F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Associate Level Software Engineer Apply Now We are looking for a skilled Frontend Engineer with experience in AngularJS, JavaScript, HTML5, and CSS3 to develop and maintain responsive, interactive, and user-friendly web applications. The candidate will work closely with backend developers working with Python, Django, and Django REST Framework (DRF) to integrate APIs and deliver seamless application functionality. The role focuses on building frontend interfaces for our food-ordering and restaurant management platform, in",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1450,18 +1566,18 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Customer Service Representative - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar)",
-      "descriptionHtml": "Customer Service Representative - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Customer Service Representative Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 15 hours ago Full Time Entry Level Customer Service Apply Now Customer Support Representative is responsible for delivering high-quality customer service through efficient call handling, accurate issue resolution, and maintaining strong customer relationships while ensuring adherence to service standards, quality benchmarks, and operational guidelines. Qualification and Experience +2 Completed / Bachelor&rsquo;s Degree Running Minimum 6 months of relevant experience in customer support or call center operations Job Description Handle inbound customer calls efficiently while meeting defined call volume and response ben",
+      "descriptionHtml": "Customer Service Representative - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Customer Service Representative Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 1 day ago Full Time Entry Level Customer Service Apply Now Customer Support Representative is responsible for delivering high-quality customer service through efficient call handling, accurate issue resolution, and maintaining strong customer relationships while ensuring adherence to service standards, quality benchmarks, and operational guidelines. Qualification and Experience +2 Completed / Bachelor&rsquo;s Degree Running Minimum 6 months of relevant experience in customer support or call center operations Job Description Handle inbound customer calls efficiently while meeting de",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
     },
     {
-      "id": "f1soft-data-engineer-extensodata",
+      "id": "f1soft-front-desk-officer-nepalgunj",
       "companyId": "f1soft",
       "company": "F1Soft Group",
-      "title": "Data Engineer",
-      "department": "Data",
-      "domain": "Data",
+      "title": "Front Desk Officer - Nepalgunj",
+      "department": "Engineering",
+      "domain": "Engineering",
       "seniority": "Mid",
       "experience": {
         "min": null,
@@ -1477,79 +1593,13 @@
       "workType": "On-site",
       "location": "Lalitpur, Nepal",
       "postedAt": null,
-      "deadline": "Dec 30, 2026",
-      "applyUrl": "https://career.f1soft.com/jobs/data-engineer-extensodata",
+      "deadline": "Dec 15, 2026",
+      "applyUrl": "https://career.f1soft.com/jobs/front-desk-officer-nepalgunj",
       "careersUrl": "https://career.f1soft.com/jobs",
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Data Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality",
-      "descriptionHtml": "Data Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eXtensoData Data Engineer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Mid Level Data Analytics/Data Engineer Apply Now We are seeking a versatile and highly motivated data professional who can bridge the gap between Data Engineering, Data Analytics, and Data Science. This role is ideal for candidates who enjoy building data pipelines, analyzing business data, and developing predictive models to solve real-world fintech challenges. Qualification and Experience Bachelor&rsquo;s degree in computer engineering, Computer Science, Data Science, Statistics, Mathematics or a related field. 3&ndash;5 years of relevant experience in Data Engineering, Analytics, Data Science, o",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-data-qa-engineer-extensodata",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Data QA Engineer",
-      "department": "QA / Testing",
-      "domain": "QA / Testing",
-      "seniority": "Mid",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [
-        "Python",
-        "Django",
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Dec 30, 2026",
-      "applyUrl": "https://career.f1soft.com/jobs/data-qa-engineer-extensodata",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Data QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospital",
-      "descriptionHtml": "Data QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eXtensoData Data QA Engineer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Mid Level Quality Assurance (QA) Apply Now The main goal of Data Quality Analyst is to prevent defects. Quality Control specialists, in their turn, analyze the test results and find mistakes. They are responsible for identifying and eliminating defects in a product (or, in other words, these engineers make sure that developers get the results they expect). Qualification and Experience Bachelor&rsquo;s degree in computer science or any other technical discipline 5+ years of prior work experience in data quality assurance or as a data quality analyst. Job Description Collaborate with Business A",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-sales-officer-f1",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Sales Officer",
-      "department": "Sales / BD",
-      "domain": "Sales / BD",
-      "seniority": "Mid",
-      "experience": {
-        "min": 4,
-        "max": 5,
-        "label": "4–5 years"
-      },
-      "techStack": [
-        "Python",
-        "Django",
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Dec 30, 2026",
-      "applyUrl": "https://career.f1soft.com/jobs/sales-officer-f1",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Sales Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality",
-      "descriptionHtml": "Sales Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Sales Officer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Mid Level Sales Apply Now Sales Officer will support the sales team in achieving revenue targets by executing product demos, managing client relationships, tracking the sales pipeline, and contributing to market expansion and product adoption across Nepal&#39;s banking and fintech sector. Qualification and Experience Bachelor&rsquo;s degree in Business, Marketing, IT, or a related field 4-5 years of experience in sales, business development, or client servicing (fintech/banking preferred) Job Description Identify and research potential new clients in BFI&rsquo;s sector Conduct regular clie",
+      "summary": "Front Desk Officer - Nepalgunj - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) ",
+      "descriptionHtml": "Front Desk Officer - Nepalgunj - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Front Desk Officer - Nepalgunj Nepalgunj, Nepal Application Deadline: Dec 15, 2026 Last Updated: 18 hours ago Full Time Entry Level Customer Service Apply Now We are seeking a proactive, responsible, and service-oriented individual to join our team as a Front Desk & Operations Support Officer . The ideal candidate will be responsible for managing front desk operations, visitor and customer assistance, agent enrollment and activation, and providing administrative and operational support to ensure smooth branch functioning. The candidate should possess strong communication and coordination skills, demonstrate a customer-focused attitude, and be capable of handling multiple responsib",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1582,7 +1632,40 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Senior QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospit",
-      "descriptionHtml": "Senior QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Travels and Tours Senior QA Engineer Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 15 hours ago Full Time Senior Level Engineering Apply Now Senior QA Engineer is responsible to lead and drive software quality assurance across the organization by establishing robust testing strategies, automation frameworks, quality standards, and continuous testing practices. Qualification and Experience Bachelor&rsquo;s degree in Computer Science, Computer Engineering, Information Technology, or a related technical discipline. 5+ years of professional experience in Software Quality Assurance, Software Testing, or Quality Job Description Test Strategy & Quality Ownership Own and drive the overall QA strategy for assigned p",
+      "descriptionHtml": "Senior QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Travels and Tours Senior QA Engineer Pulchowk, lalitpur Application Deadline: Dec 15, 2026 Last Updated: 1 day ago Full Time Senior Level Engineering Apply Now Senior QA Engineer is responsible to lead and drive software quality assurance across the organization by establishing robust testing strategies, automation frameworks, quality standards, and continuous testing practices. Qualification and Experience Bachelor&rsquo;s degree in Computer Science, Computer Engineering, Information Technology, or a related technical discipline. 5+ years of professional experience in Software Quality Assurance, Software Testing, or Quality Job Description Test Strategy & Quality Ownership Own and drive the ",
+      "requirementsHtml": "",
+      "source": "F1Soft careers",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "f1soft-sales-officer-f1",
+      "companyId": "f1soft",
+      "company": "F1Soft Group",
+      "title": "Sales Officer",
+      "department": "Sales / BD",
+      "domain": "Sales / BD",
+      "seniority": "Mid",
+      "experience": {
+        "min": 4,
+        "max": 5,
+        "label": "4–5 years"
+      },
+      "techStack": [
+        "Python",
+        "Django",
+        "QA"
+      ],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": null,
+      "deadline": "Dec 30, 2026",
+      "applyUrl": "https://career.f1soft.com/jobs/sales-officer-f1",
+      "careersUrl": "https://career.f1soft.com/jobs",
+      "applyEmail": "talent@f1soft.com",
+      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
+      "summary": "Sales Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality",
+      "descriptionHtml": "Sales Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Sales Officer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Mid Level Sales Apply Now Sales Officer will support the sales team in achieving revenue targets by executing product demos, managing client relationships, tracking the sales pipeline, and contributing to market expansion and product adoption across Nepal&#39;s banking and fintech sector. Qualification and Experience Bachelor&rsquo;s degree in Business, Marketing, IT, or a related field 4-5 years of experience in sales, business development, or client servicing (fintech/banking preferred) Job Description Identify and research potential new clients in B",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -1615,7 +1698,106 @@
       "applyEmail": "talent@f1soft.com",
       "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
       "summary": "Senior Graphic Designer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa H",
-      "descriptionHtml": "Senior Graphic Designer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Hamro Bazar Ventures Senior Graphic Designer Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 1 day ago Full Time Senior Level Graphic/Motion Designer Apply Now The Senior Graphic Designer will lead Hamrobazar&rsquo;s visual design across brand campaigns, digital platforms, advertising, and offline marketing. The ideal candidate should be able to turn marketing objectives into clear, compelling creative work, maintain brand consistency, and guide the junior designer. Qualification and Experience Bachelor&#39;s Degree completed in related discipline Typically 4+ years of relevant graphic design experience, supported by a strong portfolio. Job Description Creative direction: Develop visual concept",
+      "descriptionHtml": "Senior Graphic Designer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Hamro Bazar Ventures Senior Graphic Designer Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Senior Level Graphic/Motion Designer Apply Now The Senior Graphic Designer will lead Hamrobazar&rsquo;s visual design across brand campaigns, digital platforms, advertising, and offline marketing. The ideal candidate should be able to turn marketing objectives into clear, compelling creative work, maintain brand consistency, and guide the junior designer. Qualification and Experience Bachelor&#39;s Degree completed in related discipline Typically 4+ years of relevant graphic design experience, supported by a strong portfolio. Job Description Crea",
+      "requirementsHtml": "",
+      "source": "F1Soft careers",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "f1soft-finance-officer-f1soft",
+      "companyId": "f1soft",
+      "company": "F1Soft Group",
+      "title": "Finance Officer",
+      "department": "Finance",
+      "domain": "Finance",
+      "seniority": "Mid",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [
+        "Python",
+        "Django",
+        "QA"
+      ],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": null,
+      "deadline": "Dec 30, 2026",
+      "applyUrl": "https://career.f1soft.com/jobs/finance-officer-f1soft",
+      "careersUrl": "https://career.f1soft.com/jobs",
+      "applyEmail": "talent@f1soft.com",
+      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
+      "summary": "Finance Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitali",
+      "descriptionHtml": "Finance Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Sales Available Sales Jobs Sales Officer F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Finance Officer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Mid Level Account and Finance Apply Now The role of Finance Officer is responsible for managing day-to-day accounting and financial operations, ensuring accurate transaction processing, timely payments, and regular financial reconciliations. It involves supporting periodic financial closing, preparation of financial statements and MIS reports, and coordinating audit-related activities. Qualification and Experience Master&#39;s Degree in Management domain (completed or persuing) or Chartered Accountant. Around 4-5 years of prior work experience in F",
+      "requirementsHtml": "",
+      "source": "F1Soft careers",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "f1soft-data-engineer-extensodata",
+      "companyId": "f1soft",
+      "company": "F1Soft Group",
+      "title": "Data Engineer",
+      "department": "Data",
+      "domain": "Data",
+      "seniority": "Mid",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [
+        "Python",
+        "Django",
+        "QA"
+      ],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": null,
+      "deadline": "Dec 30, 2026",
+      "applyUrl": "https://career.f1soft.com/jobs/data-engineer-extensodata",
+      "careersUrl": "https://career.f1soft.com/jobs",
+      "applyEmail": "talent@f1soft.com",
+      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
+      "summary": "Data Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality",
+      "descriptionHtml": "Data Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eXtensoData Data Engineer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Mid Level Data Analytics/Data Engineer Apply Now We are seeking a versatile and highly motivated data professional who can bridge the gap between Data Engineering, Data Analytics, and Data Science. This role is ideal for candidates who enjoy building data pipelines, analyzing business data, and developing predictive models to solve real-world fintech challenges. Qualification and Experience Bachelor&rsquo;s degree in computer engineering, Computer Science, Data Science, Statistics, Mathematics or a related field. 3&ndash;5 years of relevant experience in Data E",
+      "requirementsHtml": "",
+      "source": "F1Soft careers",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "f1soft-data-qa-engineer-extensodata",
+      "companyId": "f1soft",
+      "company": "F1Soft Group",
+      "title": "Data QA Engineer",
+      "department": "QA / Testing",
+      "domain": "QA / Testing",
+      "seniority": "Mid",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [
+        "Python",
+        "Django",
+        "QA"
+      ],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": null,
+      "deadline": "Dec 30, 2026",
+      "applyUrl": "https://career.f1soft.com/jobs/data-qa-engineer-extensodata",
+      "careersUrl": "https://career.f1soft.com/jobs",
+      "applyEmail": "talent@f1soft.com",
+      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
+      "summary": "Data QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospital",
+      "descriptionHtml": "Data QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Marketing Assistant - Nepalgunj eSewa Assistant Manager – Business Development (Insurance & Health) eSewa Hospitality Partnership Executive (Biratnagar) eSewa Hospitality Partnership Executive (Nepalgunj) eSewa Hospitality Partnership Executive (Butwal) eSewa Business Development Assistant Vidhypro Crafts Business Development Assistant - Hospitality eSewa Business Development Executive F1Soft International SALES OFFICER eSewa Travels and Tours Business Growth Available Business Growth Jobs Research and Strategic Planning Officer Esewa Money Transfer Executive Assistant to CEO eSewa Software Engineer Available Software Engineer Jobs Backend Engineer - Python/Django F1Soft International Frontend Engineer - AngularJS F1Soft International Customer Service Available Customer Service Jobs Customer Service Representative eSewa Front Desk Officer - Nepalgunj eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Sales Available Sales Jobs Sales Officer F1Soft International Graphic/Motion Designer Available Graphic/Motion Designer Jobs Senior Graphic Designer Hamro Bazar Ventures Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Quality Assurance (QA) Available Quality Assurance (QA) Jobs Data QA Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eXtensoData Data QA Engineer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Dec 30, 2026 Last Updated: 2 days ago Full Time Mid Level Quality Assurance (QA) Apply Now The main goal of Data Quality Analyst is to prevent defects. Quality Control specialists, in their turn, analyze the test results and find mistakes. They are responsible for identifying and eliminating defects in a product (or, in other words, these engineers make sure that developers get the results they expect). Qualification and Experience Bachelor&rsquo;s degree in computer science or any other technical discipline 5+ years of prior work experience in data quality assurance or as a data quality analyst. Job D",
       "requirementsHtml": "",
       "source": "F1Soft careers",
       "listingKind": "vacancy"
@@ -2264,6 +2446,71 @@
       "listingKind": "vacancy"
     },
     {
+      "id": "yarsatech-react-native-developer",
+      "companyId": "yarsatech",
+      "company": "Yarsa Tech & Labs",
+      "title": "React Native Developer",
+      "department": "Engineering",
+      "domain": "Mobile",
+      "seniority": "Mid",
+      "experience": {
+        "min": 3,
+        "max": null,
+        "label": "3+ years"
+      },
+      "techStack": [
+        "React",
+        "JavaScript",
+        "React Native"
+      ],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Kathmandu, Nepal",
+      "postedAt": null,
+      "deadline": null,
+      "applyUrl": "https://www.yarsalabs.com/jobs/engineering/react-native-developer/",
+      "careersUrl": "https://www.yarsalabs.com/careers/",
+      "applyEmail": "careers@yarsatech.com",
+      "applyHow": "Apply on Yarsa Labs jobs portal: https://www.yarsalabs.com/jobs/engineering/react-native-developer/ or submit CV via https://support.yarsalabs.com/help/4132799015",
+      "summary": "This is a full-time position for a React Native Developer with 3 years of experience in Javascript and React Native. Salary ranges to 110,000.",
+      "descriptionHtml": "This is a full-time position for a React Native Developer with 3 years of experience in Javascript and React Native. Salary ranges to 110,000.",
+      "requirementsHtml": "",
+      "source": "Yarsa Labs careers",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "yarsatech-frappe-erpnext-developer",
+      "companyId": "yarsatech",
+      "company": "Yarsa Tech & Labs",
+      "title": "Frappe ERPNext Developer",
+      "department": "Engineering",
+      "domain": "Engineering",
+      "seniority": "Mid",
+      "experience": {
+        "min": 2,
+        "max": null,
+        "label": "2+ years"
+      },
+      "techStack": [
+        "JavaScript",
+        "Python"
+      ],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Kathmandu, Nepal",
+      "postedAt": null,
+      "deadline": null,
+      "applyUrl": "https://www.yarsalabs.com/jobs/engineering/frappe-erpnext-developer/",
+      "careersUrl": "https://www.yarsalabs.com/careers/",
+      "applyEmail": "careers@yarsatech.com",
+      "applyHow": "Apply on Yarsa Labs jobs portal: https://www.yarsalabs.com/jobs/engineering/frappe-erpnext-developer/ or submit CV via https://support.yarsalabs.com/help/4132799015",
+      "summary": "This is a full-time position for a Frappe ERPNext Developer with 2 years of experience in Python and Javascript. Salary ranges from 60,000.",
+      "descriptionHtml": "This is a full-time position for a Frappe ERPNext Developer with 2 years of experience in Python and Javascript. Salary ranges from 60,000.",
+      "requirementsHtml": "",
+      "source": "Yarsa Labs careers",
+      "listingKind": "vacancy"
+    },
+    {
       "id": "techkraft-608735000012513028",
       "companyId": "techkraft",
       "company": "Techkraft Inc.",
@@ -2318,8 +2565,8 @@
       "careersUrl": "https://veelapp.com/careers",
       "applyEmail": null,
       "applyHow": "Visit the Veel careers page to read the full job description and apply: https://veelapp.com/careers",
-      "summary": "As a Product Designer at Veel, you will drive the creation of intuitive, user-centered, and scalable product experiences. This is a high-impact individual contributor role focused on shaping design solutions, improving usability, and ensuring seamless cross-platform experiences. You’ll work closely with Product, Engineering, AI, and Business teams to align design strategy with product goals and elevate the overall user experience.",
-      "descriptionHtml": "<h3>About Veel</h3><p>Veel is an AI-powered platform that takes brands and creators From Content to Commerce. We bring UGC, influencer collaborations, social media, omnichannel distribution, and performance tracking into one scalable, affordable place, built for everyone in the creator economy.</p><p>From matching brands with the right creators to managing social media, protecting and engaging communities, and selling through live shopping, Veel's AI powers every step of the journey.</p><h3>Role Overview</h3><p>As a Product Designer at Veel, you will drive the creation of intuitive, user-centered, and scalable product experiences. This is a high-impact individual contributor role focused on shaping design solutions, improving usability, and ensuring seamless cross-platform experiences. You’ll work closely with Product, Engineering, AI, and Business teams to align design strategy with product goals and elevate the overall user experience.</p><h3>Key Responsibilities</h3><ul><li>Lead design initiatives across web and mobile platforms, delivering high-quality, user-focused experiences.</li><li>Translate complex product requirements into elegant, scalable, and intuitive design solutions.</li><li>Collaborate cross-functionally with Product, Engineering, AI/ML, and Business teams to align design with overall product strategy.</li><li>Maintain and evolve design systems, ensuring consistency and usability across products.</li><li>Apply user-centered design principles to drive usability, accessibility, and overall product quality.</li><li>Participate in design reviews, providing constructive feedback and iterating based on user research and data insights.</li><li>Balance innovation with practicality, prioritizing impactful solutions that meet business and user needs.</li></ul><h3>Key Requirements</h3><ul><li>Bachelor’s or Master’s degree in Computer Engineering/Fine arts or related field.</li><li>3+ years of hands-on experience in product design, preferably in a product-led, high-growth environment</li><li>Strong portfolio showcasing UX, UI, and product strategy for web and/or mobile platforms.</li><li>Experience delivering cross-platform, scalable solutions in complex or high-impact domains.</li><li>Deep understanding of user-centered design principles, design systems, and accessibility standards.</li><li>Excellent communication and collaboration skills, with the ability to articulate design decisions clearly.</li><li>Autonomous, proactive, and highly motivated to solve complex design problems and deliver measurable impact.</li></ul><h3>Why Join Veel?</h3><ul><li><strong>Competitive Pay & Performance Bonuses</strong> – Your hard work deserves to be rewarded.</li><li><strong>Product-Driven Culture</strong> – We follow globally recognized best practices to build world-class products.</li><li><strong>Career & Personal Growth</strong> – We grow together, setting and achieving ambitious goals.</li><li><strong>Internationally Proven Team</strong> – Work alongside some of the best minds in the industry.</li></ul><h3>Job Perks You Will Love</h3><ul><li><strong>Employee Healthcare Plan</strong> – Because your well-being matters.</li><li><strong>Company Stock Plan</strong> – If you believe in our future, we want you to be part of it.</li><li><strong>Healthy Meals and Snacks</strong> – Complimentary breakfast, lunch, dinner, coffee, and drinks—because great ideas need great fuel!</li><li><strong>Transportation & Drop-Off Service</strong> – Safe and reliable drop-off service for late shifts to ensure convenience.</li><li><strong>5 Days Work Week</strong> – Enjoy a healthy work-life balance with weekends off!</li><li><strong>Play, Relax & Bond</strong> – From futsal tournaments and gaming battles to team outings and fun office events, we make work feel like home.</li></ul>",
+      "summary": "As a Product Designer at Veel, you'll help shape how our products evolve, thinking beyond individual screens and features to create meaningful, intuitive, and scalable product experiences.This is a high-impact individual contributor role for someone who combines strong design execution with product thinking, curiosity, and a problem-solving mindset. You'll work closely with Product, Engineering, AI/ML, and Business teams to understand user needs,",
+      "descriptionHtml": "<h3>About Veel</h3><p>Veel is an AI-powered platform that takes brands and creators From Content to Commerce. We bring UGC, influencer collaborations, social media, omnichannel distribution, and performance tracking into one scalable, affordable place, built for everyone in the creator economy.</p><p>From matching brands with the right creators to managing social media, protecting and engaging communities, and selling through live shopping, Veel's AI powers every step of the journey.</p><h3>Role Overview</h3><p>As a Product Designer at Veel, you'll help shape how our products evolve, thinking beyond individual screens and features to create meaningful, intuitive, and scalable product experiences.</p><p>This is a high-impact individual contributor role for someone who combines strong design execution with product thinking, curiosity, and a problem-solving mindset. You'll work closely with Product, Engineering, AI/ML, and Business teams to understand user needs, identify opportunities, challenge assumptions, and translate complex problems into thoughtful product solutions.</p><p>We're looking for someone who understands not just how a product should look and feel, but why it should work a certain way.</p><h3>Key Responsibilities</h3><ul><li>Understand user problems, business objectives, and product goals to identify opportunities and shape end-to-end product experiences.</li><li>Participate in product discovery, challenge assumptions, evaluate trade-offs, and contribute ideas that influence product direction and prioritization.</li><li>Lead design across web and mobile platforms, from early concepts and user flows to high-fidelity interfaces and implementation.</li><li> Translate complex product requirements, workflows, and technical capabilities into elegant, intuitive, and scalable solutions.</li><li>Create reusable design patterns, maintain and evolve design systems, and ensure consistency across products and platforms.</li><li> Work closely with Product, Engineering, AI/ML, and Business teams to translate ideas into practical, impactful solutions.</li><li>Use user research, behavioral insights, product analytics, and feedback to evaluate design effectiveness and continuously improve experiences.</li></ul><h3>Key Requirements</h3><ul><li>Bachelor’s or Master’s degree in Computer Engineering/Fine arts or related field.</li><li>3+ years of hands-on experience in product design, preferably in a product-led, high-growth environment</li><li>Familiarity with AI-powered products, AI-assisted design tools, or integrating AI capabilities into user experiences.</li><li>Curiosity to experiment with emerging AI tools and identify opportunities to improve design workflows and product development efficiency.</li><li>Ability to work independently, navigate ambiguity, take ownership, and make informed design decisions.</li></ul><h3>What We're Looking For</h3><ul><li>A product thinker who happens to be an excellent designer, not just someone who makes beautiful interfaces.</li><li>Someone who is curious about how products work, why users behave the way they do, and what could be done better.</li><li>Someone comfortable working in a fast-moving environment where ideas evolve, priorities shift, and there's room to challenge the status quo.</li><li>Someone who takes ownership from identifying a problem to seeing the solution through.</li></ul><h3>Why Join Veel?</h3><ul><li><strong>Competitive Pay & Performance Bonuses</strong> – Your hard work deserves to be rewarded.</li><li><strong>Product-Driven Culture</strong> – We follow globally recognized best practices to build world-class products.</li><li><strong>Career & Personal Growth</strong> – We grow together, setting and achieving ambitious goals.</li><li><strong>Internationally Proven Team</strong> – Work alongside some of the best minds in the industry.</li></ul><h3>Job Perks You Will Love</h3><ul><li><strong>Employee Healthcare Plan</strong> – Because your well-being matters.</li><li><strong>Company Stock Plan</strong> – If you believe in our future, we want you to be part of it.</li><li><strong>Healthy Meals and Snacks</strong> – Complimentary breakfast, lunch, dinner, coffee, and drinks—because great ideas need great fuel!</li><li><strong>Transportation & Drop-Off Service</strong> – Safe and reliable drop-off service for late shifts to ensure convenience.</li><li><strong>5 Days Work Week</strong> – Enjoy a healthy work-life balance with weekends off!</li><li><strong>Play, Relax & Bond</strong> – From futsal tournaments and gaming battles to team outings and fun office events, we make work feel like home.</li></ul>",
       "requirementsHtml": "",
       "source": "Veel careers",
       "listingKind": "vacancy"
