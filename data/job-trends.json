@@ -6558,10 +6558,10 @@
   },
   {
     "date": "2026-12-16",
-    "totalJobs": 71,
+    "totalJobs": 70,
     "companyCount": 42,
     "bySeniority": {
-      "Mid": 41,
+      "Mid": 40,
       "Senior": 16,
       "Intern / Trainee": 4,
       "Manager": 5,
@@ -6571,7 +6571,7 @@
     "byDomain": {
       "Security": 3,
       "DevOps / Platform": 4,
-      "Design": 7,
+      "Design": 6,
       "Engineering": 16,
       "QA / Testing": 5,
       "Technology": 2,
@@ -6608,17 +6608,17 @@
       "GrowByData": 10,
       "Yarsa Tech & Labs": 2,
       "Techkraft Inc.": 2,
-      "Veel": 7,
+      "Veel": 6,
       "Zakipoint Health": 1,
       "Grepsr": 1
     },
     "byLocation": {
-      "Kathmandu, Nepal": 42,
+      "Kathmandu, Nepal": 41,
       "Nepal": 1,
       "Lalitpur, Nepal": 28
     },
     "byWorkType": {
-      "On-site": 66,
+      "On-site": 65,
       "Hybrid": 5
     }
   }
