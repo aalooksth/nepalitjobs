@@ -7590,5 +7590,71 @@
       "Hybrid": 10,
       "On-site": 61
     }
+  },
+  {
+    "date": "2026-12-31",
+    "totalJobs": 68,
+    "companyCount": 42,
+    "bySeniority": {
+      "Senior": 16,
+      "Mid": 33,
+      "Architect / Leadership": 5,
+      "Junior / Associate": 1,
+      "Intern / Trainee": 4,
+      "Manager": 8,
+      "Staff / Principal": 1
+    },
+    "byDomain": {
+      "Full Stack": 3,
+      "QA / Testing": 6,
+      "Client Services": 1,
+      "Design": 6,
+      "Tech": 2,
+      "Data": 5,
+      "Support": 2,
+      "Security": 3,
+      "Technology": 2,
+      "GTM Internal": 1,
+      "DevOps / Platform": 3,
+      "Finance": 3,
+      "Engineering Manager": 1,
+      "Development": 1,
+      "People / HR": 4,
+      "Sales / BD": 8,
+      "Engineering": 12,
+      "Delivery / PM": 1,
+      "AI / Machine Learning": 2,
+      "Mobile": 1,
+      "IT Services": 1
+    },
+    "byCompany": {
+      "Leapfrog Technology": 6,
+      "Verisk": 2,
+      "Cedar Gate Technologies": 8,
+      "Hybrid News Limited": 7,
+      "CloudFactory": 2,
+      "Fusemachines": 2,
+      "F1Soft Group": 9,
+      "Ycotek": 1,
+      "Zunkiree Labs": 4,
+      "Dignep Group": 1,
+      "EB Pearls": 2,
+      "Deerhold": 1,
+      "GrowByData": 10,
+      "Yarsa Tech & Labs": 2,
+      "Techkraft Inc.": 2,
+      "Veel": 7,
+      "Zakipoint Health": 1,
+      "Grepsr": 1
+    },
+    "byLocation": {
+      "Kathmandu, Nepal": 43,
+      "Nepal": 2,
+      "Lalitpur, Nepal": 23
+    },
+    "byWorkType": {
+      "Hybrid": 10,
+      "On-site": 58
+    }
   }
 ]
