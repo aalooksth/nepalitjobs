@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-31T13:47:19.773Z",
-  "jobCount": 68,
+  "generatedAt": "2027-01-01T14:22:19.341Z",
+  "jobCount": 62,
   "companyCount": 42,
   "errors": [
+    {
+      "company": "f1soft",
+      "error": "523 https://career.f1soft.com/jobs"
+    },
     {
       "company": "guardsix",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
@@ -10,10 +14,6 @@
     {
       "company": "naxa",
       "error": "fetch failed"
-    },
-    {
-      "company": "gts",
-      "error": "503 https://www.thegtspl.com/career"
     },
     {
       "company": "proshore",
@@ -853,286 +853,6 @@
       "listingKind": "talent-pool"
     },
     {
-      "id": "f1soft-business-development-manager-fonepoints",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Business Development Manager",
-      "department": "Sales / BD",
-      "domain": "Sales / BD",
-      "seniority": "Manager",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Jan 25, 2027",
-      "applyUrl": "https://career.f1soft.com/jobs/business-development-manager-fonepoints",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Business Development Manager - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Softwar",
-      "descriptionHtml": "Business Development Manager - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData People & Culture Available People & Culture Jobs People & Culture Intern eSewa Product Management Available Product Management Jobs VP of Products F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Fonepoints Business Development Manager Pulchowk, Lalitpur District, Nepal Application Deadline: Jan 25, 2027 Last Updated: 6 hours ago Full Time Managerial Level Business Development Apply Now Business Development Manager will be responsible for driving overall business segment of fonepoints, including redemption partner onboarding, management and new product sales. This position incorporates very crucial responsibilities for team management and proper mobilization of existing team members at Fonepoints. Qualification and Experience Master&#39;s (preffered) or Bachelor&#39;s Degree in Administration, Business or related discipline Upto 6 years of prior work experience at similar roles in relevant fields: Food delivery, e-Commerce, Service Marketing, Event and Hospitality Sales Job Description Identify, prospect, and onboard redemption partners across restaurants, utilities, retail, travel and tourism, lifestyle, fashion, and other sectors Negotiate partnership terms, offer structures, and revenue-sharing models that are attractive to partners and sustainable for Fonepoints Serve as the primary point of contact for redemption partners, ensuring high satisfaction, renewals, and long-term engagement Monitor market trends, competitor loyalty programs, and emerging opportunities in Nepal&#39;s fintech and consumer sectors Contribute to the development of business growth strategies, pricing models, and partner value propositions Tr",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-business-development-assistant",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Business Development Assistant",
-      "department": "Sales / BD",
-      "domain": "Sales / BD",
-      "seniority": "Mid",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Jan 25, 2027",
-      "applyUrl": "https://career.f1soft.com/jobs/business-development-assistant",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Business Development Assistant - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Business Development Available Business Development Jobs Business Development Manager Fon",
-      "descriptionHtml": "Business Development Assistant - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International People & Culture Available People & Culture Jobs People & Culture Intern eSewa Product Management Available Product Management Jobs VP of Products F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Vidhypro Crafts Business Development Assistant Pulchowk, Lalitpur District, Nepal Application Deadline: Jan 25, 2027 Last Updated: 3 hours ago Full Time Associate Level Business Development Apply Now The role of Business Development Assistant is responsible for driving business growth by identifying and developing strategic partnerships, expanding channel networks, and generating new business opportunities. It involves managing partner and client relationships, conducting product demonstrations, negotiating agreements, and driving lead conversion to achieve assigned business targets. Qualification and Experience Bachelors Degree (completed) in Business Administration or related management domain. 2-3 years of prior work experience in Business Development roles with exposure in industries such as: ERP/Software Solutions, SaaS, and IT Services. Candidates with experience as FMCG Dealer Development Officers, Dealer Sales In-charges, or in distributor/channel management may also be considered. Job Description Identify, approach, and develop strategic partnerships and channel partners to expand business reach. Conduct product demonstrations, negotiate business terms, and facilitate partnership agreements and contract signings. Generate referrals lead through partner networks and other business channels, and drive lead conversion into paying customers. Build and nurture relationships with existing clients and partners to improve r",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-software-engineer-qa-fonenxt",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Software Engineer - QA",
-      "department": "QA / Testing",
-      "domain": "QA / Testing",
-      "seniority": "Mid",
-      "experience": {
-        "min": 3,
-        "max": null,
-        "label": "3+ years"
-      },
-      "techStack": [
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Jan 25, 2027",
-      "applyUrl": "https://career.f1soft.com/jobs/software-engineer-qa-fonenxt",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Software Engineer - QA - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Business Development Available Business Development Jobs Business Development Manager Fonepoints ",
-      "descriptionHtml": "Software Engineer - QA - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData People & Culture Available People & Culture Jobs People & Culture Intern eSewa Product Management Available Product Management Jobs VP of Products F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV FoneNXT Software Engineer - QA F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Jan 25, 2027 Last Updated: 3 hours ago Full Time Mid Level Quality Assurance (QA) Apply Now Software QA Engineer will be responsible for carrying out both automation and manual testing across web/ mobile environments and overseeing all aspects of software and product testing. Qualification and Experience Bachelor&rsquo;s degree in Computer Science, Computer Engineering or related technical discipline Preferrable; 3+ years of experience as a QA Engineer. Job Description Create detailed, comprehensive and well-structured test plans and test cases. Estimate, Prioritize and co-ordinate testing activities. Perform thorough regression testing when bugs are resolved. Analyse product requirements and system requirements. Ensure quality of the product and product documentation Discover, report and manage the life cycle of issues and bugs. Work in Scrum/Kanban team environment to size and plan the requirements. Research on the new technology and techniques for continuous improvements of the product. Automate web and mobile applications. Required Skills Test Cases and Testing Activities. Manual/Automation QA API Testing Knowledge in Cypress or any other automation frameworks. Task Ownership Dedication and Communication Benefits of Working at FoneNXT Stellar opportunity to work with the rising company. The amazing and passionate young team, bea",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-data-qa-engineer-extensodata",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Data QA Engineer",
-      "department": "QA / Testing",
-      "domain": "QA / Testing",
-      "seniority": "Mid",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Jan 25, 2027",
-      "applyUrl": "https://career.f1soft.com/jobs/data-qa-engineer-extensodata",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Data QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer -",
-      "descriptionHtml": "Data QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Product Management Available Product Management Jobs VP of Products F1Soft International People & Culture Available People & Culture Jobs People & Culture Intern eSewa Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eXtensoData Data QA Engineer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Jan 25, 2027 Last Updated: 3 hours ago Full Time Mid Level Quality Assurance (QA) Apply Now The main goal of Data Quality Analyst is to prevent defects. Quality Control specialists, in their turn, analyze the test results and find mistakes. They are responsible for identifying and eliminating defects in a product (or, in other words, these engineers make sure that developers get the results they expect). Qualification and Experience Bachelor&rsquo;s degree in computer science or any other technical discipline 1-4 years of prior work experience in data quality assurance or as a data quality analyst. Job Description Collaborate with Business Analysts, Data Analysts and DE team to understand business requirements, design specifications, and technical implementations. Develop and execute comprehensive test plans, test cases, and test scripts for ETL processes, data pipelines, and transformation workflows. Conduct end-to-end testing of data platforms to ensure accuracy, integrity, and scalability of data processes. Identify, document and track defects, working closely with the engineering team to ensure timely resolution of issues. Automate data validation and performance testing to enhance efficiency and reliability of data systems. Continuously monitor data quality, identifying gaps and opportunities to improve test coverage and validation str",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-vp-of-products-f1soft",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "VP of Products",
-      "department": "Engineering",
-      "domain": "Engineering",
-      "seniority": "Architect / Leadership",
-      "experience": {
-        "min": 12,
-        "max": null,
-        "label": "12+ years"
-      },
-      "techStack": [
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Jan 25, 2027",
-      "applyUrl": "https://career.f1soft.com/jobs/vp-of-products-f1soft",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "VP of Products - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - Q",
-      "descriptionHtml": "VP of Products - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Product Management Available Product Management Jobs VP of Products F1Soft International People & Culture Available People & Culture Jobs People & Culture Intern eSewa Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International VP of Products F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Jan 25, 2027 Last Updated: 3 hours ago Full Time Managerial Level Product Management Apply Now The Vice President (VP) of Products leads the organization&#39;s product portfolio. The role translates business strategy into product strategy, manages the end-to-end product lifecycle, and ensures sustainable product growth, innovation, market competitiveness and operational excellence. The VP of Products shall ensure that all our products are designed and developed as standardized, scalable, secure, configurable, commercially viable and globally competitive solutions. The aim is to minimize client-specific development while maximizing product adoption, customer value and recurring revenue. Qualification and Experience Master&#39;s degree (MBA or technology management) or Bachelor&rsquo;s degree in Computer Science, Engineering, Business or a related field is preferred. 12+ years of experience in product management, technology or fintech, including 5+ years leading product teams. Proven ownership of a multi-product portfolio in digital banking, payments or financial services. Track record of commercializing products and growing recurring revenue. Experience working with banks and financial institutions, including regulatory and compliance requirements. Job Description 1. Product Vision, Strategy & Planning Define product vision, strategy an",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-PC-I-34",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "People & Culture Intern",
-      "department": "People / HR",
-      "domain": "People / HR",
-      "seniority": "Intern / Trainee",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [
-        "QA"
-      ],
-      "employmentType": "Internship",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Jan 14, 2027",
-      "applyUrl": "https://career.f1soft.com/jobs/PC-I-34",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "People & Culture Intern - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Eng",
-      "descriptionHtml": "People & Culture Intern - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData People & Culture Available People & Culture Jobs People & Culture Intern eSewa Product Management Available Product Management Jobs VP of Products F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa People & Culture Intern Pulchowk, Lalitpur District, Nepal Application Deadline: Jan 14, 2027 Last Updated: 1 week ago Full Time Entry Level People & Culture Apply Now As a People & Culture Intern at eSewa Ltd., you&#39;ll play a key role in supporting our team, contributing to initiatives that enhance our company culture. This role offers the chance to develop your HR skills, collaborate with different departments, and gain hands-on experience in a fast-paced environment. Qualification and Experience Minimum qualification: Bachelors Running Job Description Conduct calls with customers to understand their needs, gather feedback, and maintain strong relationships. Collect, analyze, and compile customer feedback to provide insights for improving products or services. Support the team in preparing reports, presentations, and other documentation required for business development initiatives. Help coordinate follow-ups with clients, ensuring timely responses to inquiries and feedback Collaborate with cross-functional teams to ensure smooth operations and project execution across multiple sites. Assist with different projects and requests, providing support to key stakeholders and team members. Maintain and update project documentation, ensuring accurate and timely communication of project status and progress. Ability to travel to various locations, as needed for project-related activities. Required Skills Strong communication and ",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-senior-qa-engineer-1",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Senior QA Engineer",
-      "department": "QA / Testing",
-      "domain": "QA / Testing",
-      "seniority": "Senior",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Jan 15, 2027",
-      "applyUrl": "https://career.f1soft.com/jobs/senior-qa-engineer-1",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Senior QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer",
-      "descriptionHtml": "Senior QA Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International People & Culture Available People & Culture Jobs People & Culture Intern eSewa Product Management Available Product Management Jobs VP of Products F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eSewa Travels and Tours Senior QA Engineer Pulchowk, lalitpur Application Deadline: Jan 15, 2027 Last Updated: 1 week ago Full Time Senior Level Engineering Apply Now Senior QA Engineer is responsible to lead and drive software quality assurance across the organization by establishing robust testing strategies, automation frameworks, quality standards, and continuous testing practices. Qualification and Experience Bachelor&rsquo;s degree in Computer Science, Computer Engineering, Information Technology, or a related technical discipline. 5+ years of professional experience in Software Quality Assurance, Software Testing, or Quality Job Description Test Strategy & Quality Ownership Own and drive the overall QA strategy for assigned products and projects. Define appropriate testing approaches, methodologies, tools, environments, and quality standards based on product requirements and risk. Review requirements, user stories, specifications, and technical design documents to identify ambiguities, quality risks, and potential defects at an early stage. Establish quality gates and ensure appropriate testing is completed before production releases. Ensure quality is embedded throughout the SDLC, rather than being limited to the final testing phase. Test Planning & Execution Create and maintain comprehensive test plans, test scenarios, test cases, test data, and test execution strategies. Ensure adequate coverage of functional, integration, reg",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-finance-officer-f1soft",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Finance Officer",
-      "department": "Finance",
-      "domain": "Finance",
-      "seniority": "Mid",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Jan 25, 2027",
-      "applyUrl": "https://career.f1soft.com/jobs/finance-officer-f1soft",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Finance Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - ",
-      "descriptionHtml": "Finance Officer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData People & Culture Available People & Culture Jobs People & Culture Intern eSewa Product Management Available Product Management Jobs VP of Products F1Soft International Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV F1Soft International Finance Officer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Jan 25, 2027 Last Updated: 3 hours ago Full Time Mid Level Account and Finance Apply Now The role of Finance Officer is responsible for managing day-to-day accounting and financial operations, ensuring accurate transaction processing, timely payments, and regular financial reconciliations. It involves supporting periodic financial closing, preparation of financial statements and MIS reports, and coordinating audit-related activities. Qualification and Experience Master&#39;s Degree in Management domain (completed or persuing) or Chartered Accountant. Around 4-5 years of prior work experience in Finance related roles. Job Description Responsible for booking vouchers, local purchases, merchant bills, receipts, and payment transactions accurately and on time. Process and settle payments to merchants, suppliers, employees, and other stakeholders within the required timeline. Perform timely reconciliation of bank accounts and party/vendor/customer balances. Complete periodic accounting and financial closing activities within the defined timelines. Prepare and support periodic financial statements, MIS reports, and other reports as assigned by the supervisor. Coordinate and support internal and external audit activities, including preparation of required schedules, documents, and supporting information. Support business performance analysi",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
-      "id": "f1soft-data-engineer-extensodata",
-      "companyId": "f1soft",
-      "company": "F1Soft Group",
-      "title": "Data Engineer",
-      "department": "Data",
-      "domain": "Data",
-      "seniority": "Mid",
-      "experience": {
-        "min": null,
-        "max": null,
-        "label": "Not specified"
-      },
-      "techStack": [
-        "Machine Learning",
-        "QA"
-      ],
-      "employmentType": "Full-time",
-      "workType": "On-site",
-      "location": "Lalitpur, Nepal",
-      "postedAt": null,
-      "deadline": "Jan 15, 2027",
-      "applyUrl": "https://career.f1soft.com/jobs/data-engineer-extensodata",
-      "careersUrl": "https://career.f1soft.com/jobs",
-      "applyEmail": "talent@f1soft.com",
-      "applyHow": "Apply on https://career.f1soft.com/jobs. F1Soft Group also accepts CVs at talent@f1soft.com.",
-      "summary": "Data Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Business Development Available Business Development Jobs Business Development Manager Fonepoints Business ",
-      "descriptionHtml": "Data Engineer - Career at F1Soft Group Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV Career Categories Quality Assurance (QA) Available Quality Assurance (QA) Jobs Software Engineer - QA FoneNXT Data QA Engineer eXtensoData Business Development Available Business Development Jobs Business Development Manager Fonepoints Business Development Assistant Vidhypro Crafts Account and Finance Available Account and Finance Jobs Finance Officer F1Soft International Data Analytics/Data Engineer Available Data Analytics/Data Engineer Jobs Data Engineer eXtensoData People & Culture Available People & Culture Jobs People & Culture Intern eSewa Product Management Available Product Management Jobs VP of Products F1Soft International Engineering Available Engineering Jobs Senior QA Engineer eSewa Travels and Tours Find Jobs Browse Jobs by Category Jobs by Level Jobs by Type Hiring Companies Support How it works FAQs About F1Soft Group Drop your CV eXtensoData Data Engineer F1Soft Tower, Pulchowk, Lalitpur District, Nepal Application Deadline: Jan 15, 2027 Last Updated: 7 hours ago Full Time Mid Level Data Analytics/Data Engineer Apply Now We are seeking a versatile and highly motivated data professional who can bridge the gap between Data Engineering, Data Analytics, and Data Science. This role is ideal for candidates who enjoy building data pipelines, analyzing business data, and developing predictive models to solve real-world fintech challenges. Qualification and Experience Bachelor&rsquo;s degree in computer engineering, Computer Science, Data Science, Statistics, Mathematics or a related field. 3-5 years of relevant experience in Data Engineering, Analytics, Data Science, or Big Data platforms. Graduates from TU or KU recognized universities are highly encouraged to apply. Job Description Design, develop, and maintain scalable data pipelines. Build and optimize ETL/ELT workflows. Work with Data Lakehouse and Data Warehouse architectures. Ensure data quality, reliability, and governance. Process large-scale structured and unstructured datasets. Perform exploratory data analysis and business intelligence reporting. Create dashboards, KPIs, and executive reports. Analyze customer behavior, transaction trends, and business performance. Generate actionable insights to support decision-making. Develop predictive models and machine learning solutions. Build customer segmentation, recomm",
-      "requirementsHtml": "",
-      "source": "F1Soft careers",
-      "listingKind": "vacancy"
-    },
-    {
       "id": "ycotek-project-manager",
       "companyId": "ycotek",
       "company": "Ycotek",
@@ -1155,6 +875,93 @@
       "careersUrl": "https://ycotek.com/careers-at-yco/",
       "applyEmail": "hr@ycotek.com",
       "applyHow": "See openings on https://ycotek.com/careers-at-yco/ or write to hr@ycotek.com.",
+      "summary": "",
+      "descriptionHtml": "",
+      "requirementsHtml": "",
+      "source": "Careers page",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "gts-frontend-developer",
+      "companyId": "gts",
+      "company": "Geek Tech Solutions",
+      "title": "Frontend Developer",
+      "department": "Frontend",
+      "domain": "Frontend",
+      "seniority": "Mid",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": null,
+      "deadline": null,
+      "applyUrl": "https://www.thegtspl.com/career",
+      "careersUrl": "https://www.thegtspl.com/career",
+      "applyEmail": "thegtsplcareer@gmail.com",
+      "applyHow": "See openings on https://www.thegtspl.com/career or write to thegtsplcareer@gmail.com.",
+      "summary": "",
+      "descriptionHtml": "",
+      "requirementsHtml": "",
+      "source": "Careers page",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "gts-backend-developer",
+      "companyId": "gts",
+      "company": "Geek Tech Solutions",
+      "title": "Backend Developer",
+      "department": "Backend",
+      "domain": "Backend",
+      "seniority": "Mid",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": null,
+      "deadline": null,
+      "applyUrl": "https://www.thegtspl.com/career",
+      "careersUrl": "https://www.thegtspl.com/career",
+      "applyEmail": "thegtsplcareer@gmail.com",
+      "applyHow": "See openings on https://www.thegtspl.com/career or write to thegtsplcareer@gmail.com.",
+      "summary": "",
+      "descriptionHtml": "",
+      "requirementsHtml": "",
+      "source": "Careers page",
+      "listingKind": "vacancy"
+    },
+    {
+      "id": "gts-full-stack-developer",
+      "companyId": "gts",
+      "company": "Geek Tech Solutions",
+      "title": "Full Stack Developer",
+      "department": "Full Stack",
+      "domain": "Full Stack",
+      "seniority": "Mid",
+      "experience": {
+        "min": null,
+        "max": null,
+        "label": "Not specified"
+      },
+      "techStack": [],
+      "employmentType": "Full-time",
+      "workType": "On-site",
+      "location": "Lalitpur, Nepal",
+      "postedAt": null,
+      "deadline": null,
+      "applyUrl": "https://www.thegtspl.com/career",
+      "careersUrl": "https://www.thegtspl.com/career",
+      "applyEmail": "thegtsplcareer@gmail.com",
+      "applyHow": "See openings on https://www.thegtspl.com/career or write to thegtsplcareer@gmail.com.",
       "summary": "",
       "descriptionHtml": "",
       "requirementsHtml": "",
